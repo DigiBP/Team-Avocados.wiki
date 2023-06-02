@@ -68,6 +68,9 @@ After the deadline, the HR manager sends a link to the "Applicants with tasks" d
 
 
 ## To-Be-Process
+### Job Application Process
+![MicrosoftTeams-image](https://github.com/DigiBP/Team-Avocados/assets/51289552/f8ad915c-ba56-45cf-a24a-5cbcebcb1ffe)
+
 
 
 ## Integration
