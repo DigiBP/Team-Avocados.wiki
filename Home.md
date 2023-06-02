@@ -27,6 +27,45 @@ Additionally, the manual nature of the process increases the possibility of mist
 
 ## Digitalization Steps
 
+Start Hiring Process
+
+The process starts by filling out the "Avocado" application request form for a new vacancy. You can find the form at https://avocadoteamolten.blogspot.com/p/start-hiring-process.html. After filling out this form:
+
+a) It creates a Google Sheet at https://docs.google.com/spreadsheets/d/1RJrXUqu752IEdzXHDzapjx9D_Qx91xUdA0y0yErxop4/edit#gid=745014368.
+
+b) It sends a notification to the HR manager's email that there is a new request.
+
+The HR manager opens a Google Sheet and uses the add-on "CHAT GPT for docs" inside the sheet to write the job text. After the CHAT GPT text is written and edited, the HR manager copies the job line to a second sheet within the document.
+
+This action triggers the script in make.com to create "Vacancy form Approval and notify Hiring manager." A new row in the Google Sheet updates the Google Form at https://docs.google.com/forms/d/18h6fdFhm93o8I8gcDr6QmqePoSiiGHFbiZgV7zKqq6M/edit, where the Hiring Manager can read the Vacancy text, edit it, and submit.
+
+After the Hiring Manager submits the Form:
+
+a) It sends an email to the HR manager that the Vacancy text is ready.
+
+b) It creates a new row in the Google Sheet at https://docs.google.com/spreadsheets/d/17i9H-005-jFDv5h35n2n8ZX8DWUVjX7WxcDoGL89XOQ/edit#gid=1903239970.
+
+The HR manager manually creates/changes the script for the Telegram bot.
+
+A new row in the Google Sheet from the previous action publishes the draft for the vacancy text on the corporate site at https://avocadoteamolten.blogspot.com/.
+
+The HR manager publishes the draft, triggering a post on their LinkedIn profile with a link to the chat-bot.
+
+## First Stage
+
+The applicant starts the Telegram bot, triggering the make.com scenario "From first contact with applicant to ask to complete a task." Inside this scenario, all applicant data is collected in our database at https://docs.google.com/spreadsheets/d/1ISpSu1nxhqAUCZm6f1OLuMFPmz-Kyb_rC2A1GSb4mEs/edit#gid=0.
+
+If the applicant within this scenario does not formally meet the requirements of the job, it triggers a "Rejection scenario" in make.com. They are asked if they want to leave their data in our database. If they choose to do so, their data remains, and they are sent a "Staying in touch" message. If they do not want to leave their data, it is deleted, and they are sent a "Your data has been deleted" message.
+
+If the applicant qualifies, the bot asks them to perform a creative task.
+
+When the applicant performs the task, their data goes to the Google Sheet "Applicants with tasks" at https://docs.google.com/spreadsheets/d/17mvXzZ4ED96ni4ETstLweqnlSgD2uyOPsPqVD0brCKw/edit#gid=0 as part of the make.com scenario "Makes a Google Sheet with candidates and completed tasks."
+
+A new row in the previous Google Sheet notifies the HR manager about new applications.
+
+After the deadline, the HR manager sends a link to the "Applicants with tasks" database to the Hiring manager.
+
+
 
 ## To-Be-Process
 
