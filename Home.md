@@ -71,8 +71,26 @@ After the deadline, the HR manager sends a link to the "Applicants with tasks" d
 ### Job Application Process
 ![MicrosoftTeams-image](https://github.com/DigiBP/Team-Avocados/assets/51289552/f8ad915c-ba56-45cf-a24a-5cbcebcb1ffe)
 
+The HR process commences with the start event triggered by the receipt of a candidate's application. It initiates the evaluation phase, enabling the HR team to assess the candidate's suitability for the open position.
 
+The initial task involves evaluating the candidate, where the HR team carefully examines their application and qualifications. This step forms the basis for the subsequent decision-making process.
+
+At a critical juncture in the process, an Exclusive Gateway is encountered. This gateway, named "Evaluation Outcome," determines the course of action based on the outcome of the evaluation. It determines whether the candidate is accepted or rejected for further consideration.
+
+In the event that the candidate meets the necessary criteria, the process proceeds along the "Accepted" path. The system then engages in a service task known as "Check Available Time Slots" to ascertain suitable interview or discussion times.
+
+Following this, another service task named "Send Calendar Invites" is executed, wherein the system dispatches calendar invites to the accepted candidate for the scheduled interview or discussion slots.
+
+Finally, the process culminates with an end event denoted as "Invitation Sent," signifying the successful transmission of calendar invites. This conclusion signifies the completion of the process for this candidate.
+
+In cases where the candidate does not meet the required standards during the "Evaluation Outcome" gateway, the process follows the "Rejected" path. Consequently, the process reaches its conclusion with an end event labeled "Candidate Rejected," indicating the rejection of the candidate's application. No further action is necessary for this particular application.
+
+This comprehensive process facilitates a streamlined evaluation and scheduling mechanism for the HR department, ensuring efficient handling of applications and effective arrangement of interviews or discussions with accepted candidates.
 
 ## Integration
 
 ## Conclusion
+
+## Limitations
+
+Because of the schedule meeting process, all operations were depleated quickly, making it necessary to buy the option to add operations.
