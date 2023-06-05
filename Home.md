@@ -69,13 +69,33 @@ After the deadline, the HR manager sends a link to the "Applicants with tasks" d
 
 ## To-Be-Process
 
-## HR Recruiting process
+### HR Recruiting process
 ![HR process](https://github.com/DigiBP/Team-Avocados/assets/51289552/b356d163-00a8-443c-a5d1-38d718a3c33f)
+
+The HR process initiates with an start event triggered by a candidate's action, specifically when a link on LinkedIn is clicked. This event marks the beginning of the HR process, signaling the candidate's interest in potential opportunities.
+
+Upon initiation, the process progresses to a service task titled "Initiate chat with bot." This task involves engaging an automated chatbot to interact with the candidate, providing initial information and gathering necessary details.
+
+The subsequent service task, "Store data," is associated with the "HR Recruitment Data" database. This task ensures the candidate's information is securely stored and easily accessible for future evaluation and reference.
+
+After the data is stored, the process proceeds to the service task "Evaluate candidate," where HR personnel assess the candidate's qualifications, experience, and suitability for the desired role.
+
+At this stage, the process reaches an XOR gateway that presents two possible paths: "Rejected" and "Not rejected." These paths represent the diverging outcomes based on the evaluation results.
+
+If the candidate is deemed "Not rejected," the process advances to the user task "Invite suitable candidates." Here, the HR team extends invitations to promising candidates, encouraging them to proceed further in the selection process. This user task leads to a black box labeled "Chatbot," representing an automated system or mechanism that manages further interactions with the invited candidates.
+
+Subsequently, the process concludes with an end event, signifying the successful completion of the HR process for the invited candidates.
+
+On the other hand, if the evaluation results lead to the "Rejected" path, the process encounters another XOR gateway that poses the question, "Delete data?" This gateway allows for different actions based on the decision to retain or delete candidate data.
+
+If the decision is "No," indicating the retention of data, the process concludes with a messaging end event, signifying the closure of the process without further action.
+
+However, if the decision is "Yes," denoting the deletion of data, the process proceeds to the user task "Delete Data." This task ensures the removal of candidate data from the "HR Recruitment Data" database, maintaining data privacy and compliance. Finally, the process concludes with an end event, representing the finalization of the deletion process.
 
 ### Job Application Process
 ![MicrosoftTeams-image](https://github.com/DigiBP/Team-Avocados/assets/51289552/f8ad915c-ba56-45cf-a24a-5cbcebcb1ffe)
 
-The HR process commences with the start event triggered by the receipt of a candidate's application. It initiates the evaluation phase, enabling the HR team to assess the candidate's suitability for the open position.
+The "Job Application" process commences with the start event triggered by the receipt of a candidate's application. It initiates the evaluation phase, enabling the HR team to assess the candidate's suitability for the open position.
 
 The initial task involves evaluating the candidate, where the HR team carefully examines their application and qualifications. This step forms the basis for the subsequent decision-making process.
 
@@ -91,8 +111,37 @@ In cases where the candidate does not meet the required standards during the "Ev
 
 This comprehensive process facilitates a streamlined evaluation and scheduling mechanism for the HR department, ensuring efficient handling of applications and effective arrangement of interviews or discussions with accepted candidates.
 
+### Vacancy posting
+![grafik](https://github.com/DigiBP/Team-Avocados/assets/51289552/e8c4af8b-e23a-4723-9ad6-31c3443d0afc)
 
-![Evaluate candidate](https://github.com/DigiBP/Team-Avocados/assets/51289552/092bb40d-be34-4490-8358-78a2321d4eaf)
+The process begins when a vacancy form is submitted, triggering the start event. This form serves as the initial step in the recruitment process, providing essential details for the job opening.
+
+Following the start event, the first user task involves entering the provided information into Google Sheets. This task ensures that all relevant data is accurately recorded and organized for further processing.
+
+Once the row is successfully entered, the process moves on to the service task of updating the approval form for the job description. This step ensures that the job description aligns with the provided information and meets the necessary standards.
+
+Subsequently, the service task of creating a draft is executed. This involves formulating a preliminary version of the job description, incorporating the updated details. The draft is then reviewed and refined as necessary.
+
+Finally, the job description is published to LinkedIn through the service task "Publish to LinkedIn." This step maximizes the reach and visibility of the job opening, attracting potential candidates to apply.
+
+The process concludes with the end event, signifying the successful completion of the process. This section of the HR process highlights the efficient handling of vacancy submissions, ensuring accurate data entry, alignment of job descriptions, and effective publication of job openings on LinkedIn.
+
+### Rejection process
+![grafik](https://github.com/DigiBP/Team-Avocados/assets/51289552/84f06beb-b348-438b-81c2-3f49e33e2696)
+
+In this process within the HR department, the workflow begins with the service task "Check for Deletion." This task involves verifying whether any data is eligible for deletion in the system.
+
+Following this, the process encounters an XOR Gateway named "Keep Candidates Data?" - a crucial decision point. The gateway presents two paths: "Yes" and "No," each representing a different course of action.
+
+If the decision is to keep the candidates' data, the process proceeds along the "Yes" path. The subsequent service task, "Keep Data," ensures that the candidate data is retained in the system, thus maintaining their records for future reference.
+
+Following the retention of data, the process reaches an end event, indicating the successful completion of the process.
+
+On the other hand, if the decision is to not keep the candidates' data, the process follows the "No" path. This leads to the service task "Delete Data," which initiates the removal of candidate data from the HR Recruitment Data database artifact.
+
+After the successful deletion, the process continues with the service task "Send Confirmation." This task involves sending a confirmation message or notification to the rejected job applicant, ensuring they are informed of the data deletion.
+
+Finally, the process concludes with an end event.
 
 ## Integration
 
