@@ -149,4 +149,4 @@ Finally, the process concludes with an end event.
 
 ## Limitations
 
-Because of the schedule meeting process, all operations were depleated quickly, making it necessary to buy the option to add operations.
+Because of the schedule meeting process, all operations in Make.com were depleated quickly, making it necessary to buy the option to add operations.
