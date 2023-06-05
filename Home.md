@@ -68,6 +68,10 @@ After the deadline, the HR manager sends a link to the "Applicants with tasks" d
 
 
 ## To-Be-Process
+
+## HR Recruiting process
+![HR process](https://github.com/DigiBP/Team-Avocados/assets/51289552/b356d163-00a8-443c-a5d1-38d718a3c33f)
+
 ### Job Application Process
 ![MicrosoftTeams-image](https://github.com/DigiBP/Team-Avocados/assets/51289552/f8ad915c-ba56-45cf-a24a-5cbcebcb1ffe)
 
@@ -86,6 +90,9 @@ Finally, the process culminates with an end event denoted as "Invitation Sent," 
 In cases where the candidate does not meet the required standards during the "Evaluation Outcome" gateway, the process follows the "Rejected" path. Consequently, the process reaches its conclusion with an end event labeled "Candidate Rejected," indicating the rejection of the candidate's application. 
 
 This comprehensive process facilitates a streamlined evaluation and scheduling mechanism for the HR department, ensuring efficient handling of applications and effective arrangement of interviews or discussions with accepted candidates.
+
+
+![Evaluate candidate](https://github.com/DigiBP/Team-Avocados/assets/51289552/092bb40d-be34-4490-8358-78a2321d4eaf)
 
 ## Integration
 
