@@ -19,6 +19,8 @@ Additionally, the manual nature of the process increases the possibility of mist
 
 ![grafik](https://github.com/DigiBP/Team-Avocados/assets/51289552/78dcf4e7-0cb6-400b-ae1e-aab9700c21b3)
 
+![MicrosoftTeams-image (7)](https://github.com/DigiBP/Team-Avocados/assets/51289552/4b7191a6-525a-4a6d-a602-a2e7d2c9822d)
+
 Breakdown Pain Points
 * Many dependancies with different Key Stakeholders
 * User task are error prone
@@ -33,7 +35,11 @@ Breakdown Pain Points
 ### Make Scenario 1: Change Vacancy form Approval and notify Hiring manager
 ![grafik](https://github.com/DigiBP/Team-Avocados/assets/51289552/f7653286-d5bb-49f2-9c1d-251bf72dad0f)
 
+The process of initiating the hiring procedure for a new vacancy at Avocado begins by completing the application request form titled "Avocado." You can find the necessary form at the following link: [https://avocadoteamolten.blogspot.com/p/start-hiring-process.html](https://avocadoteamolten.blogspot.com/p/start-hiring-process.html). Once you have filled out the form, a Google Sheet will be generated, accessible through this link: [https://docs.google.com/spreadsheets/d/1RJrXUqu752IEdzXHDzapjx9D_Qx91xUdA0y0yErxop4/edit#gid=745014368](https://docs.google.com/spreadsheets/d/1RJrXUqu752IEdzXHDzapjx9D_Qx91xUdA0y0yErxop4/edit#gid=745014368). 
+
 ![grafik](https://github.com/DigiBP/Team-Avocados/assets/51289552/b0e1088f-238a-4cb1-a743-b37bfb669896)
+
+An email notification will be sent to the HR manager, informing them about the new request. The HR manager will then proceed to open the Google Sheet and employ the "CHAT GPT for docs" add-on within the sheet to compose the job text. Once the HR manager has written and edited the job description, they will copy the job line to a second sheet within the document.
 
 ![MicrosoftTeams-image (2)](https://github.com/DigiBP/Team-Avocados/assets/51289552/3a106f42-39f9-47c1-b867-8b92ee00a028)
 
@@ -47,10 +53,6 @@ Breakdown Pain Points
 
 ![MicrosoftTeams-image (4)](https://github.com/DigiBP/Team-Avocados/assets/51289552/5e9e1452-a44c-4085-b2a0-a11d0cad6814)
 
-The process of initiating the hiring procedure for a new vacancy at Avocado begins by completing the application request form titled "Avocado." You can find the necessary form at the following link: [https://avocadoteamolten.blogspot.com/p/start-hiring-process.html](https://avocadoteamolten.blogspot.com/p/start-hiring-process.html). Once you have filled out the form, a Google Sheet will be generated, accessible through this link: [https://docs.google.com/spreadsheets/d/1RJrXUqu752IEdzXHDzapjx9D_Qx91xUdA0y0yErxop4/edit#gid=745014368](https://docs.google.com/spreadsheets/d/1RJrXUqu752IEdzXHDzapjx9D_Qx91xUdA0y0yErxop4/edit#gid=745014368). Furthermore, an email notification will be sent to the HR manager, informing them about the new request.
-
-The HR manager will then proceed to open the Google Sheet and employ the "CHAT GPT for docs" add-on within the sheet to compose the job text. Once the HR manager has written and edited the job description, they will copy the job line to a second sheet within the document.
-
 Subsequently, this action will trigger a script implemented in make.com, resulting in the creation of the "Vacancy form Approval and notify Hiring manager" process. This process will update a Google Form, which you can access through the following link: [https://docs.google.com/forms/d/18h6fdFhm93o8I8gcDr6QmqePoSiiGHFbiZgV7zKqq6M/edit](https://docs.google.com/forms/d/18h6fdFhm93o8I8gcDr6QmqePoSiiGHFbiZgV7zKqq6M/edit). By accessing this form, the Hiring Manager will have the opportunity to review, modify, and finally submit the Vacancy text.
 
 Once the Hiring Manager has completed the form submission, they will receive an email notification confirming that the Vacancy text is ready. Simultaneously, a new row will be added to the Google Sheet located at [https://docs.google.com/spreadsheets/d/17i9H-005-jFDv5h35n2n8ZX8DWUVjX7WxcDoGL89XOQ/edit#gid=1903239970](https://docs.google.com/spreadsheets/d/17i9H-005-jFDv5h35n2n8ZX8DWUVjX7WxcDoGL89XOQ/edit#gid=1903239970).
@@ -58,6 +60,8 @@ Once the Hiring Manager has completed the form submission, they will receive an 
 To further proceed, the HR manager will manually create or modify the script for the Telegram bot. In addition, an additional row in the Google Sheet resulting from the previous step will trigger the publication of the draft for the vacancy text on the corporate site. You can access the corporate site at the following link: [https://avocadoteamolten.blogspot.com/](https://avocadoteamolten.blogspot.com/).
 
 Finally, the HR manager will publish the draft, leading to an automatic post on their LinkedIn profile. This post will contain a link to the chat-bot, facilitating further engagement and communication.
+
+## First stage of Hiring Process
 
 ### Make Scenario 4: From first contact with applicant to ask to complete a task
 
@@ -91,6 +95,8 @@ A new row in the previous Google Sheet notifies the HR manager about new applica
 
 After the deadline, the HR manager sends a link to the "Applicants with tasks" database to the Hiring manager.
 
+## Second stage interview
+
 ### Make Scenario 7: Start Second Interview: 
 ![grafik](https://github.com/DigiBP/Team-Avocados/assets/51289552/f2ae08d7-b270-410f-9957-8c3a2259e227)
 
@@ -117,7 +123,6 @@ At this stage, the process reaches an XOR gateway that presents two possible pat
 If the candidate is not rejected, the process advances to the user task "add candidate to database". Here, the HR team adds the candidate to the Google Sheets database and ends the process in the second stage of the HR Process.
 
 On the other hand, if the evaluation results are negative, the candidate is rejected. The following service task "Rejection Process" is executed which leads to the end event "Candidate rejected".
-
 
 ### Evaluate candidate
 ![grafik](https://github.com/DigiBP/Team-Avocados/assets/51289552/fa784ba2-a4a4-4070-92db-cd98da88b49a)
@@ -168,7 +173,6 @@ Finally, the job description is published to LinkedIn through the service task "
 
 The process concludes with the end event, signifying the successful completion of the process. This section of the HR process highlights the efficient handling of vacancy submissions, ensuring accurate data entry, alignment of job descriptions, and effective publication of job openings on LinkedIn.
 
-
 ## Integration
 3 different HTTP request
 
@@ -177,10 +181,12 @@ The process concludes with the end event, signifying the successful completion o
 The Avocado HR recruitment process underwent a comprehensive analysis and digitalization effort by Team-Avocados. The current "As-Is" process highlighted several pain points, including dependencies on various stakeholders, complexity, communication challenges, and a steep learning curve. To address these issues, a series of digitalization steps were proposed, encompassing the initiation of the hiring process, modification of vacancy form approvals, drafting for the corporate site, transferring vacancy text to LinkedIn, managing initial contact with applicants, organizing applicant data, conducting second interviews, and integrating webhooks and Google Calendar functionalities.
 
 These digitalization steps aimed to streamline and automate the HR recruitment process, minimizing manual efforts, errors, and improving the overall candidate experience. The proposed "To-Be" process models demonstrated a more efficient approach, incorporating evaluation, scheduling, rejection, and data management tasks. It provided a clear roadmap for leveraging technology to optimize the hiring procedure.
+
 ## Limitations
 
 Because of the schedule meeting process, all operations in Make.com were depleated quickly, making it necessary to buy the option to add operations.
 To limit the scope and increase simplicity we focused on the essentiel process flow, without extensive error handling and alternative paths.
+Also, with the free version of make.com, you can only schedule a maximum of two scenarios.
 
 ## Instructions
 
