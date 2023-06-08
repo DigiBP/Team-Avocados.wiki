@@ -16,7 +16,7 @@
 
 
 ## Introduction
-Smart Avocs, a dynamic and innovative legal solutions provider, has recognized the need to enhance its HR recruitment processes through digitalization. With a focus on attracting top legal talent, streamlining the candidate experience, and optimizing resource allocation, the company aims to leverage digital tools and technologies to expedite the hiring process and ensure a fair and unbiased selection process. 
+Avocado is a small chain of stores located in three cities: London, Manchester, Brisbone. They are looking for as low-cost as possible solution in the area of HR process automation.
 
 ## As-Is-Process
 Businesses must prioritize quality, high standards, and innovation across all facets of their operations if they want to succeed. The hiring of outstanding individuals is a key component that contributes to these attributes. Within the organization, the hiring process plays a strategic function that necessitates a thorough review of the candidate's profile while assuring alignment with the overall strategy, vision, and long-term objectives of the business. The importance of developing a strong hiring procedure that successfully spots and recruits top people that can contribute to the company's success and personify its fundamental values is highlighted in this abstract.
@@ -24,6 +24,8 @@ Businesses must prioritize quality, high standards, and innovation across all fa
 Numerous manual stages are currently involved in the Smart Avocs HR recruitment process, which presents a number of difficulties and constraints. First off, relying on manual processes creates a labor- and time-intensive process. It takes a lot of time and effort for HR employees to manually execute operations like posting jobs, screening resumes, and candidate evaluation.
 
 Additionally, the manual nature of the process increases the possibility of mistakes and discrepancies. When numerous people are involved in different stages of recruiting, there is a higher chance of misunderstandings, data entry errors, and the opportunity to miss qualified candidates. These mistakes might result in missed opportunities and make it more difficult to find the people who are most fit for the organization.
+
+![grafik](https://github.com/DigiBP/Team-Avocados/assets/51289552/78dcf4e7-0cb6-400b-ae1e-aab9700c21b3)
 
 ## Digitalization Steps
 
@@ -143,7 +145,11 @@ After the successful deletion, the process continues with the service task "Send
 
 Finally, the process concludes with an end event.
 
+![grafik](https://github.com/DigiBP/Team-Avocados/assets/51289552/c654df61-ba5a-4631-8102-99a99a1735ab)
+
+
 ## Integration
+3 different HTTP request
 
 ## Conclusion
 
