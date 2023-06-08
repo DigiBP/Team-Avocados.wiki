@@ -70,54 +70,32 @@ The subsequent service task, "Store data," is associated with the "Google Sheets
 
 After the data is stored, the process proceeds to the service task "Evaluate candidate," where the candidate's qualifications, experience, and suitability for the desired role is assessed by the HR department.
 
-At this stage, the process reaches an XOR gateway that presents two possible paths: "Rejected" and "Not rejected." These paths represent the diverging outcomes based on the evaluation results.
+At this stage, the process reaches an XOR gateway that presents two possible paths for answering the question if the candidate is "Rejected?". These paths represent the diverging outcomes based on the evaluation results.
 
-If the candidate is deemed "Not rejected," the process advances to the user task "Invite suitable candidates." Here, the HR team extends invitations to promising candidates, encouraging them to proceed further in the selection process. This user task leads to a black box labeled "Chatbot," representing an automated system or mechanism that manages further interactions with the invited candidates.
+If the candidate is not rejected, the process advances to the user task "add candidate to database". Here, the HR team adds the candidate to the Google Sheets database and ends the process in the second stage of the HR Process.
 
-Subsequently, the process concludes with an end event, signifying the successful completion of the HR process for the invited candidates.
+On the other hand, if the evaluation results are negative, the candidate is rejected. The following service task "Rejection Process" is executed which leads to the end event "Candidate rejected".
 
-On the other hand, if the evaluation results lead to the "Rejected" path, the process encounters another XOR gateway that poses the question, "Delete data?" This gateway allows for different actions based on the decision to retain or delete candidate data.
 
-If the decision is "No," indicating the retention of data, the process concludes with a messaging end event, signifying the closure of the process without further action.
+### Evaluate candidate
+![grafik](https://github.com/DigiBP/Team-Avocados/assets/51289552/fa784ba2-a4a4-4070-92db-cd98da88b49a)
 
-However, if the decision is "Yes," denoting the deletion of data, the process proceeds to the user task "Delete Data." This task ensures the removal of candidate data from the "HR Recruitment Data" database, maintaining data privacy and compliance. Finally, the process concludes with an end event, representing the finalization of the deletion process.
-
-### Job Application Process
-![MicrosoftTeams-image](https://github.com/DigiBP/Team-Avocados/assets/51289552/f8ad915c-ba56-45cf-a24a-5cbcebcb1ffe)
-
-The "Job Application" process commences with the start event triggered by the receipt of a candidate's application. It initiates the evaluation phase, enabling the HR team to assess the candidate's suitability for the open position.
-
-The initial task involves evaluating the candidate, where the HR team carefully examines their application and qualifications. This step forms the basis for the subsequent decision-making process.
+The "Evaluate candidate" process commences with the messaging start event triggered by the receipt of the candidate evaluation. It initiates the evaluation phase, enabling the HR team to assess the candidate's suitability for the open position.
 
 At a critical juncture in the process, an Exclusive Gateway is encountered. This gateway, named "Evaluation Outcome," determines the course of action based on the outcome of the evaluation. It determines whether the candidate is accepted or rejected for further consideration.
 
 In the event that the candidate meets the necessary criteria, the process proceeds along the "Accepted" path. The system then engages in a service task known as "Check Available Time Slots" to ascertain suitable interview or discussion times.
 
-Following this, another service task named "Send Calendar Invites" is executed, wherein the system dispatches calendar invites to the accepted candidate for the scheduled interview or discussion slots.
+Following this, the next service task named "Send Calendar Invites" is executed, wherein the system dispatches calendar invites to the accepted candidate for the scheduled interview or discussion slots.
 
 Finally, the process culminates with an end event denoted as "Invitation Sent," signifying the successful transmission of calendar invites. This conclusion signifies the completion of the process for this candidate.
 
-In cases where the candidate does not meet the required standards during the "Evaluation Outcome" gateway, the process follows the "Rejected" path. Consequently, the process reaches its conclusion with an end event labeled "Candidate Rejected," indicating the rejection of the candidate's application. 
+In cases where the candidate does not meet the required standards during the "Evaluation Outcome" gateway, the process follows the "Rejected" path. Consequently, the process reaches its conclusion with an end event, indicating the rejection of the candidate's application. 
 
 This comprehensive process facilitates a streamlined evaluation and scheduling mechanism for the HR department, ensuring efficient handling of applications and effective arrangement of interviews or discussions with accepted candidates.
 
-### Vacancy posting
-![grafik](https://github.com/DigiBP/Team-Avocados/assets/51289552/e8c4af8b-e23a-4723-9ad6-31c3443d0afc)
-
-The process begins when a vacancy form is submitted, triggering the start event. This form serves as the initial step in the recruitment process, providing essential details for the job opening.
-
-Following the start event, the first user task involves entering the provided information into Google Sheets. This task ensures that all relevant data is accurately recorded and organized for further processing.
-
-Once the row is successfully entered, the process moves on to the service task of updating the approval form for the job description. This step ensures that the job description aligns with the provided information and meets the necessary standards.
-
-Subsequently, the service task of creating a draft is executed. This involves formulating a preliminary version of the job description, incorporating the updated details. The draft is then reviewed and refined as necessary.
-
-Finally, the job description is published to LinkedIn through the service task "Publish to LinkedIn." This step maximizes the reach and visibility of the job opening, attracting potential candidates to apply.
-
-The process concludes with the end event, signifying the successful completion of the process. This section of the HR process highlights the efficient handling of vacancy submissions, ensuring accurate data entry, alignment of job descriptions, and effective publication of job openings on LinkedIn.
-
 ### Rejection process
-![grafik](https://github.com/DigiBP/Team-Avocados/assets/51289552/84f06beb-b348-438b-81c2-3f49e33e2696)
+![grafik](https://github.com/DigiBP/Team-Avocados/assets/51289552/cb27cd90-a23c-45e3-b784-31da5decf320)
 
 In this process within the HR department, the workflow begins with the service task "Check for Deletion." This task involves verifying whether any data is eligible for deletion in the system.
 
@@ -132,6 +110,21 @@ On the other hand, if the decision is to not keep the candidates' data, the proc
 After the successful deletion, the process continues with the service task "Send Confirmation." This task involves sending a confirmation message or notification to the rejected job applicant, ensuring they are informed of the data deletion.
 
 Finally, the process concludes with an end event.
+
+### Vacancy posting
+![grafik](https://github.com/DigiBP/Team-Avocados/assets/51289552/e8c4af8b-e23a-4723-9ad6-31c3443d0afc)
+
+The process begins when a "Vacancy form was submitted", triggering the start event. This form serves as the initial step in the recruitment process, providing essential details for the job opening.
+
+Following the start event, the first user task involves entering the provided information into Google Sheets. This task ensures that all relevant data is accurately recorded and organized for further processing.
+
+Once the row is successfully entered, the process moves on to the service task of updating the approval form for the job description. This step ensures that the job description aligns with the provided information and meets the necessary standards.
+
+Subsequently, the service task "Notify HR Manager" is executed. The HR manager is informed to check the updated approval form for the job description. Next Service task executed is the "HR Approval", where the execution is given by the HR Manager.  
+
+Finally, the job description is published to LinkedIn through the service task "Publish to LinkedIn." This step maximizes the reach and visibility of the job opening, attracting potential candidates to apply.
+
+The process concludes with the end event, signifying the successful completion of the process. This section of the HR process highlights the efficient handling of vacancy submissions, ensuring accurate data entry, alignment of job descriptions, and effective publication of job openings on LinkedIn.
 
 ![grafik](https://github.com/DigiBP/Team-Avocados/assets/51289552/c654df61-ba5a-4631-8102-99a99a1735ab)
 
