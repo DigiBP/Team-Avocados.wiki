@@ -159,7 +159,7 @@ After the successful deletion, the process continues with the service task "Send
 Finally, the process concludes with an end event.
 
 ### Vacancy posting
-![grafik](https://github.com/DigiBP/Team-Avocados/assets/51289552/e8c4af8b-e23a-4723-9ad6-31c3443d0afc)
+![grafik](https://github.com/DigiBP/Team-Avocados/assets/51289552/924e8961-aacc-455b-ab40-489d03111f30)
 
 The process begins when a "Vacancy form was submitted", triggering the start event. This form serves as the initial step in the recruitment process, providing essential details for the job opening.
 
