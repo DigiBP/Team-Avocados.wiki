@@ -1,11 +1,3 @@
-# Team-Avocados
-
-**Team**
- * Erzhena Batorova
- * Florian Jäger 
- * Egzon Cenaj
- * Oliver Markovic
-
 ## Table of Contents
 1. [Introduction](introduction)
 2. [As-Is-Process](#as-is-process)
