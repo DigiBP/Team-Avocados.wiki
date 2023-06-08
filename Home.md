@@ -27,9 +27,33 @@ Additionally, the manual nature of the process increases the possibility of mist
 
 ![grafik](https://github.com/DigiBP/Team-Avocados/assets/51289552/78dcf4e7-0cb6-400b-ae1e-aab9700c21b3)
 
+Breakdown Pain Points
+* Many dependancies with different Key Stakeholders
+* User task are error prone
+* Overall complexity of the model rises
+* High communication overhead
+* Steeper learning curve for users and stakeholders involved in the process
+
 ## Digitalization Steps
 
-Start Hiring Process
+### Start Hiring Process
+
+### Make Scenario 1: Change Vacancy form Approval and notify Hiring manager
+![grafik](https://github.com/DigiBP/Team-Avocados/assets/51289552/f7653286-d5bb-49f2-9c1d-251bf72dad0f)
+
+![grafik](https://github.com/DigiBP/Team-Avocados/assets/51289552/b0e1088f-238a-4cb1-a743-b37bfb669896)
+
+![MicrosoftTeams-image (2)](https://github.com/DigiBP/Team-Avocados/assets/51289552/3a106f42-39f9-47c1-b867-8b92ee00a028)
+
+### Make Scenario 2: When vacancy text is approved make draft for corporate site
+![grafik](https://github.com/DigiBP/Team-Avocados/assets/51289552/c5ff7204-96ee-45e5-963d-10d9fbf1e499)
+
+![MicrosoftTeams-image (3)](https://github.com/DigiBP/Team-Avocados/assets/51289552/1d28f8ae-b9e1-4459-972a-8288ade54efa)
+
+### Make Scenario 3: Copy vacancy text from corporate site to LinkedIn
+![grafik](https://github.com/DigiBP/Team-Avocados/assets/51289552/33b43764-4b96-4f70-badb-97f2d726c548)
+
+![MicrosoftTeams-image (4)](https://github.com/DigiBP/Team-Avocados/assets/51289552/5e9e1452-a44c-4085-b2a0-a11d0cad6814)
 
 The process of initiating the hiring procedure for a new vacancy at Avocado begins by completing the application request form titled "Avocado." You can find the necessary form at the following link: [https://avocadoteamolten.blogspot.com/p/start-hiring-process.html](https://avocadoteamolten.blogspot.com/p/start-hiring-process.html). Once you have filled out the form, a Google Sheet will be generated, accessible through this link: [https://docs.google.com/spreadsheets/d/1RJrXUqu752IEdzXHDzapjx9D_Qx91xUdA0y0yErxop4/edit#gid=745014368](https://docs.google.com/spreadsheets/d/1RJrXUqu752IEdzXHDzapjx9D_Qx91xUdA0y0yErxop4/edit#gid=745014368). Furthermore, an email notification will be sent to the HR manager, informing them about the new request.
 
@@ -43,7 +67,25 @@ To further proceed, the HR manager will manually create or modify the script for
 
 Finally, the HR manager will publish the draft, leading to an automatic post on their LinkedIn profile. This post will contain a link to the chat-bot, facilitating further engagement and communication.
 
-## First Stage
+### Make Scenario 4: From first contact with applicant to ask to complete a task
+
+![grafik](https://github.com/DigiBP/Team-Avocados/assets/51289552/01a46405-f2a3-4d69-aaa0-2a6f48fa3aca)
+
+![MicrosoftTeams-image (6)](https://github.com/DigiBP/Team-Avocados/assets/51289552/10767ebc-61c5-4659-a4c7-9d4a7f05fcea)
+
+![grafik](https://github.com/DigiBP/Team-Avocados/assets/51289552/8d89adb9-0129-400e-96b7-c6e4f6d9f35f)
+
+### Make Scenario 5: Makes a google sheet with candidates and completed tasks
+![grafik](https://github.com/DigiBP/Team-Avocados/assets/51289552/ca436b53-fc60-4088-9ad4-95d36aa9e86c)
+
+### Make Scenario 6: Rejection scenario
+![grafik](https://github.com/DigiBP/Team-Avocados/assets/51289552/bf32c2b9-c85d-41e6-8194-140672a1f42c)
+
+![grafik](https://github.com/DigiBP/Team-Avocados/assets/51289552/223f74cb-e885-43de-95cb-8eb0d1e56c0d)
+
+![grafik](https://github.com/DigiBP/Team-Avocados/assets/51289552/93b6de18-b5cf-4f2a-9dc6-6844336d9eb2)
+
+![grafik](https://github.com/DigiBP/Team-Avocados/assets/51289552/e5fd9696-bd91-44cb-a6b6-0fb00e97ef95)
 
 The applicant starts the Telegram bot, triggering the make.com scenario "From first contact with applicant to ask to complete a task." Inside this scenario, all applicant data is collected in our database at https://docs.google.com/spreadsheets/d/1ISpSu1nxhqAUCZm6f1OLuMFPmz-Kyb_rC2A1GSb4mEs/edit#gid=0.
 
@@ -57,7 +99,15 @@ A new row in the previous Google Sheet notifies the HR manager about new applica
 
 After the deadline, the HR manager sends a link to the "Applicants with tasks" database to the Hiring manager.
 
+### Make Scenario 7: Start Second Interview: 
+![grafik](https://github.com/DigiBP/Team-Avocados/assets/51289552/f2ae08d7-b270-410f-9957-8c3a2259e227)
 
+### Make Scenario 8: Integration Webhooks, Google Calendar
+![grafik](https://github.com/DigiBP/Team-Avocados/assets/51289552/e0b361e5-801d-46e1-a87e-3bae75a6529e)
+
+![grafik](https://github.com/DigiBP/Team-Avocados/assets/51289552/cb2d2425-1e94-43a6-a0da-91b68a067771)
+
+![grafik](https://github.com/DigiBP/Team-Avocados/assets/51289552/d87abfe0-2a1b-417f-8fb4-3927d46a251a)
 
 ## To-Be-Process
 
@@ -126,15 +176,83 @@ Finally, the job description is published to LinkedIn through the service task "
 
 The process concludes with the end event, signifying the successful completion of the process. This section of the HR process highlights the efficient handling of vacancy submissions, ensuring accurate data entry, alignment of job descriptions, and effective publication of job openings on LinkedIn.
 
-![grafik](https://github.com/DigiBP/Team-Avocados/assets/51289552/c654df61-ba5a-4631-8102-99a99a1735ab)
-
 
 ## Integration
 3 different HTTP request
 
 ## Conclusion
 
+The Avocado HR recruitment process underwent a comprehensive analysis and digitalization effort by Team-Avocados. The current "As-Is" process highlighted several pain points, including dependencies on various stakeholders, complexity, communication challenges, and a steep learning curve. To address these issues, a series of digitalization steps were proposed, encompassing the initiation of the hiring process, modification of vacancy form approvals, drafting for the corporate site, transferring vacancy text to LinkedIn, managing initial contact with applicants, organizing applicant data, conducting second interviews, and integrating webhooks and Google Calendar functionalities.
+
+These digitalization steps aimed to streamline and automate the HR recruitment process, minimizing manual efforts, errors, and improving the overall candidate experience. The proposed "To-Be" process models demonstrated a more efficient approach, incorporating evaluation, scheduling, rejection, and data management tasks. It provided a clear roadmap for leveraging technology to optimize the hiring procedure.
 ## Limitations
 
 Because of the schedule meeting process, all operations in Make.com were depleated quickly, making it necessary to buy the option to add operations.
 To limit the scope and increase simplicity we focused on the essentiel process flow, without extensive error handling and alternative paths.
+
+## Instructions
+
+Instruction for the Usage of the HR Recruitment Automation Solution
+
+To use the HR recruitment automation solution, you need to have the Telegram app installed on your phone and use either the web or desktop version of Telegram chat. Follow the steps below:
+
+Step 1: Install Telegram
+
+You'll need to download and install the Telegram app on your smartphone. You can find it in the App Store for iOS or Google Play Store for Android. Once installed, set up your account following the on-screen instructions.
+
+Step 2: Access Telegram on Desktop
+
+For a better experience, you can use the desktop version of Telegram. You can either download the desktop app from the Telegram website or use the web version at web.telegram.org. Log in with your account details.
+
+Step 3: Access the Bot
+
+Use the provided bot link to start a chat with our bot. Simply paste the link into your web browser or into the search bar in the Telegram app. Once you've navigated to the bot, click "Start" to initiate a conversation.
+
+Step 4: Interact with the Bot
+
+The bot will guide you through a series of questions related to the HR recruitment process. Depending on your answers, you will proceed through different stages of the recruitment process. The bot communicates with the backend workflow engine (Camunda), deployed on Heroku, through HTTP requests with JSON bodies, creating a dynamic and interactive experience.
+
+Step 5: Follow the Recruitment Process
+
+If you are successful in the initial stages, you will be guided through subsequent steps of the recruitment process. In case of rejection, you'll be informed accordingly by the bot.
+
+Step 6: Manage your Process
+
+Through your interaction with the bot, your responses and progress are logged in the BPMN models in Camunda, tracking the recruitment process in real-time.
+
+Step 7: Complete the Recruitment Process
+
+Once you've passed all the stages, the bot will confirm your successful completion of the recruitment process. You may then be contacted by the HR department for further instructions.
+
+Please note that the process of interaction with the bot may vary depending on the specific workflow and rules set up in the BPMN models and the automation rules established on make.com. The instructions provided here should serve as a general guide.
+
+For any issues or queries, feel free to contact our support team.
+
+
+**Instruction for the Usage of make.com Scenarios in the HR Recruitment Automation Solution**
+
+Make.com scenarios correspond with the various stages of the HR recruitment process, each mirroring a specific BPMN model deployed in Camunda. They have been divided into specific folders for clarity and ease of management. Here's how to navigate them:
+
+**Step 1: Understand the Folder Structure**
+
+The folder structure in make.com is crucial for understanding which part of the recruitment process you're currently dealing with. Folders are categorized as follows:
+
+1. **Communication**: This folder contains HTTP requests which are not directly tied to the recruitment process. These are essential for the backend operations and system communications but may not be of immediate concern to an end-user.
+
+2. **First Stage of Hiring Process**: This folder corresponds to the BPMN models 'HR Process' and 'HR Process_rejected'. It represents the initial stage of the recruitment process where preliminary assessments take place. The automations here guide a candidate through initial screening questions and determine whether they're fit to proceed further or will be rejected.
+
+3. **Second Stage Interview**: This folder corresponds to the BPMN model 'HR Process Evaluate and Invite'. This stage of the process is focused on the evaluation of successful candidates from the first stage and extending an invitation for a formal interview.
+
+4. **Start Hiring Process**: This folder corresponds to the BPMN model 'HR Process_Vacancy'. It represents the publishing stage of the recruitment process. **Step 2: Navigate through the Scenarios**
+
+Depending on your role in the recruitment process (candidate, HR personnel, manager, etc.), you'll interact with different scenarios within these folders. For candidates, their interaction is primarily through the Telegram bot which interacts with the make.com scenarios in the background.
+
+For HR personnel and other users managing or observing the process, it's crucial to understand which make.com scenario corresponds to the current stage of each candidate's recruitment process. This will allow you to accurately track the status of each candidate, and manage or intervene in the process if necessary.
+
+Please remember that each scenario is automated with low-code solutions provided by make.com, which communicate with the corresponding BPMN models in Camunda using HTTP requests with JSON bodies.
+
+**Step 3: Complete the Process**
+
+As the recruitment process progresses, each candidate will move from one scenario to the next, until they reach the 'Start Hiring Process' scenario, or are filtered out of the process. As a manager, you can view this progression in real-time on make.com, and make adjustments as necessary.
+
+Remember, for any issues or queries, our support team is ready to assist. Always ensure you have the most up-to-date information regarding the make.com scenarios and corresponding BPMN models to make the most effective use of the system.
