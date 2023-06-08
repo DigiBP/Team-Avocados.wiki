@@ -81,7 +81,7 @@ Finally, the HR manager will publish the draft, leading to an automatic post on 
 
 The applicant starts the Telegram bot, triggering the make.com scenario "From first contact with applicant to ask to complete a task." Inside this scenario, all applicant data is collected in our database at https://docs.google.com/spreadsheets/d/1ISpSu1nxhqAUCZm6f1OLuMFPmz-Kyb_rC2A1GSb4mEs/edit#gid=0.
 
-If the applicant within this scenario does not formally meet the requirements of the job, it triggers a "Rejection scenario" in make.com. They are asked if they want to leave their data in our database. If they choose to do so, their data remains, and they are sent a "Staying in touch" message. If they do not want to leave their data, it is deleted, and they are sent a "Your data has been deleted" message.
+If the applicant within this scenario does not formally meet the requirements of the job, it triggers a "Rejection scenario" in make.com. They are asked if they want to leave their data in our database. If they choose to do so, their data remains, and they are sent a "We keep your data" message. If they do not want to leave their data, it is deleted, and they are sent a "We have deleted you data" message.
 
 If the applicant qualifies, the bot asks them to perform a creative task.
 
