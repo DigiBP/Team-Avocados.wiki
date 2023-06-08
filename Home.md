@@ -31,27 +31,17 @@ Additionally, the manual nature of the process increases the possibility of mist
 
 Start Hiring Process
 
-The process starts by filling out the "Avocado" application request form for a new vacancy. You can find the form at https://avocadoteamolten.blogspot.com/p/start-hiring-process.html. After filling out this form:
+The process of initiating the hiring procedure for a new vacancy at Avocado begins by completing the application request form titled "Avocado." You can find the necessary form at the following link: [https://avocadoteamolten.blogspot.com/p/start-hiring-process.html](https://avocadoteamolten.blogspot.com/p/start-hiring-process.html). Once you have filled out the form, a Google Sheet will be generated, accessible through this link: [https://docs.google.com/spreadsheets/d/1RJrXUqu752IEdzXHDzapjx9D_Qx91xUdA0y0yErxop4/edit#gid=745014368](https://docs.google.com/spreadsheets/d/1RJrXUqu752IEdzXHDzapjx9D_Qx91xUdA0y0yErxop4/edit#gid=745014368). Furthermore, an email notification will be sent to the HR manager, informing them about the new request.
 
-a) It creates a Google Sheet at https://docs.google.com/spreadsheets/d/1RJrXUqu752IEdzXHDzapjx9D_Qx91xUdA0y0yErxop4/edit#gid=745014368.
+The HR manager will then proceed to open the Google Sheet and employ the "CHAT GPT for docs" add-on within the sheet to compose the job text. Once the HR manager has written and edited the job description, they will copy the job line to a second sheet within the document.
 
-b) It sends a notification to the HR manager's email that there is a new request.
+Subsequently, this action will trigger a script implemented in make.com, resulting in the creation of the "Vacancy form Approval and notify Hiring manager" process. This process will update a Google Form, which you can access through the following link: [https://docs.google.com/forms/d/18h6fdFhm93o8I8gcDr6QmqePoSiiGHFbiZgV7zKqq6M/edit](https://docs.google.com/forms/d/18h6fdFhm93o8I8gcDr6QmqePoSiiGHFbiZgV7zKqq6M/edit). By accessing this form, the Hiring Manager will have the opportunity to review, modify, and finally submit the Vacancy text.
 
-The HR manager opens a Google Sheet and uses the add-on "CHAT GPT for docs" inside the sheet to write the job text. After the CHAT GPT text is written and edited, the HR manager copies the job line to a second sheet within the document.
+Once the Hiring Manager has completed the form submission, they will receive an email notification confirming that the Vacancy text is ready. Simultaneously, a new row will be added to the Google Sheet located at [https://docs.google.com/spreadsheets/d/17i9H-005-jFDv5h35n2n8ZX8DWUVjX7WxcDoGL89XOQ/edit#gid=1903239970](https://docs.google.com/spreadsheets/d/17i9H-005-jFDv5h35n2n8ZX8DWUVjX7WxcDoGL89XOQ/edit#gid=1903239970).
 
-This action triggers the script in make.com to create "Vacancy form Approval and notify Hiring manager." A new row in the Google Sheet updates the Google Form at https://docs.google.com/forms/d/18h6fdFhm93o8I8gcDr6QmqePoSiiGHFbiZgV7zKqq6M/edit, where the Hiring Manager can read the Vacancy text, edit it, and submit.
+To further proceed, the HR manager will manually create or modify the script for the Telegram bot. In addition, an additional row in the Google Sheet resulting from the previous step will trigger the publication of the draft for the vacancy text on the corporate site. You can access the corporate site at the following link: [https://avocadoteamolten.blogspot.com/](https://avocadoteamolten.blogspot.com/).
 
-After the Hiring Manager submits the Form:
-
-a) It sends an email to the HR manager that the Vacancy text is ready.
-
-b) It creates a new row in the Google Sheet at https://docs.google.com/spreadsheets/d/17i9H-005-jFDv5h35n2n8ZX8DWUVjX7WxcDoGL89XOQ/edit#gid=1903239970.
-
-The HR manager manually creates/changes the script for the Telegram bot.
-
-A new row in the Google Sheet from the previous action publishes the draft for the vacancy text on the corporate site at https://avocadoteamolten.blogspot.com/.
-
-The HR manager publishes the draft, triggering a post on their LinkedIn profile with a link to the chat-bot.
+Finally, the HR manager will publish the draft, leading to an automatic post on their LinkedIn profile. This post will contain a link to the chat-bot, facilitating further engagement and communication.
 
 ## First Stage
 
@@ -72,15 +62,13 @@ After the deadline, the HR manager sends a link to the "Applicants with tasks" d
 ## To-Be-Process
 
 ### HR Recruiting process
-![HR process](https://github.com/DigiBP/Team-Avocados/assets/51289552/b356d163-00a8-443c-a5d1-38d718a3c33f)
+![grafik](https://github.com/DigiBP/Team-Avocados/assets/51289552/3efc268e-6dbd-481e-8699-0db492f5d3a4)
 
-The HR process initiates with an start event triggered by a candidate's action, specifically when a link on LinkedIn is clicked. This event marks the beginning of the HR process, signaling the candidate's interest in potential opportunities.
+The HR process initiates with an start event triggered by the chat conversation data received with the job applicant from Telegram bot. This event marks the beginning of the HR process, signaling the candidate's interest in potential opportunities.
 
-Upon initiation, the process progresses to a service task titled "Initiate chat with bot." This task involves engaging an automated chatbot to interact with the candidate, providing initial information and gathering necessary details.
+The subsequent service task, "Store data," is associated with the "Google Sheets" database. This task ensures the candidate's information is securely stored and easily accessible for future evaluation and reference.
 
-The subsequent service task, "Store data," is associated with the "HR Recruitment Data" database. This task ensures the candidate's information is securely stored and easily accessible for future evaluation and reference.
-
-After the data is stored, the process proceeds to the service task "Evaluate candidate," where HR personnel assess the candidate's qualifications, experience, and suitability for the desired role.
+After the data is stored, the process proceeds to the service task "Evaluate candidate," where the candidate's qualifications, experience, and suitability for the desired role is assessed by the HR department.
 
 At this stage, the process reaches an XOR gateway that presents two possible paths: "Rejected" and "Not rejected." These paths represent the diverging outcomes based on the evaluation results.
 
@@ -156,3 +144,4 @@ Finally, the process concludes with an end event.
 ## Limitations
 
 Because of the schedule meeting process, all operations in Make.com were depleated quickly, making it necessary to buy the option to add operations.
+To limit the scope and increase simplicity we focused on the essentiel process flow, without extensive error handling and alternative paths.
