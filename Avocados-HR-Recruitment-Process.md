@@ -280,4 +280,4 @@ Please remember that each scenario is automated with low-code solutions provided
 
 As the recruitment process progresses, each candidate will move from one scenario to the next, until they reach the 'Start Hiring Process' scenario, or are filtered out of the process. As a manager, you can view this progression in real-time on make.com, and make adjustments as necessary.
 
-Remember, for any issues or queries, our support team is ready to assist. Always ensure you have the most up-to-date information regarding the make.com scenarios and corresponding BPMN models to make the most effective use of the system.
+Remember, for any issues or queries, our support team is ready to assist. Always ensure you have the most up-to-date information regarding the make.com scenarios and corresponding BPMN models to make the most effective use of the system. Please also regard the txt. file containing all the credentials to the used platforms, accessable on the main menu of Github for Team Avocado.
