@@ -3,8 +3,10 @@
 2. [As-Is-Process](#as-is-process)
 3. [Digitalization Steps](#digitalization-steps)
 4. [To-Be-Process](#to-be-process)
-5. [Integration](integration)
-6. [Conclusion](conclusion)
+5. [Integration](#integration)
+6. [Conclusion](#conclusion)
+7. [Limitations](#limitation)
+8. [Instructions](#instructions)
 
 
 ## Introduction
