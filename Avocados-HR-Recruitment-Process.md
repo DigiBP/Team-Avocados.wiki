@@ -35,31 +35,32 @@ Breakdown Pain Points
 ### Make Scenario 1: Change Vacancy form Approval and notify Hiring manager
 ![grafik](https://github.com/DigiBP/Team-Avocados/assets/51289552/f7653286-d5bb-49f2-9c1d-251bf72dad0f)
 
-The process of initiating the hiring procedure for a new vacancy at Avocado begins by completing the application request form titled "Avocado." You can find the necessary form at the following link: [https://avocadoteamolten.blogspot.com/p/start-hiring-process.html](https://avocadoteamolten.blogspot.com/p/start-hiring-process.html). Once you have filled out the form, a Google Sheet will be generated, accessible through this link: [https://docs.google.com/spreadsheets/d/1RJrXUqu752IEdzXHDzapjx9D_Qx91xUdA0y0yErxop4/edit#gid=745014368](https://docs.google.com/spreadsheets/d/1RJrXUqu752IEdzXHDzapjx9D_Qx91xUdA0y0yErxop4/edit#gid=745014368). 
-
-![grafik](https://github.com/DigiBP/Team-Avocados/assets/51289552/b0e1088f-238a-4cb1-a743-b37bfb669896)
-
-An email notification will be sent to the HR manager, informing them about the new request. The HR manager will then proceed to open the Google Sheet and employ the "CHAT GPT for docs" add-on within the sheet to compose the job text. Once the HR manager has written and edited the job description, they will copy the job line to a second sheet within the document.
+The process of initiating the hiring procedure for a new vacancy at Avocado begins by completing the application request form titled "Avocado." You can find the necessary form at the following link: [https://avocadoteamolten.blogspot.com/p/start-hiring-process.html](https://avocadoteamolten.blogspot.com/p/start-hiring-process.html). Once you have filled out the form, a Google Sheet will be generated, accessible through this link: [https://docs.google.com/spreadsheets/d/1RJrXUqu752IEdzXHDzapjx9D_Qx91xUdA0y0yErxop4/edit#gid=745014368](https://docs.google.com/spreadsheets/d/1RJrXUqu752IEdzXHDzapjx9D_Qx91xUdA0y0yErxop4/edit#gid=745014368). The first HTTP request (40) sends a message to the Heroku deployment of Camunda to start the process. Then the next HTTP request (41) fetches the data for the service task 'updateApprovalForm' via POST request to the URL 'https://digibp.herokuapp.com/engine-rest/external-task/fetchAndLock'. After the form was filled out the next HTTP request (45) sends a /complete POST request to signal the finish of the service task.
 
 ![MicrosoftTeams-image (2)](https://github.com/DigiBP/Team-Avocados/assets/51289552/3a106f42-39f9-47c1-b867-8b92ee00a028)
 
-### Make Scenario 2: When vacancy text is approved make draft for corporate site
-![grafik](https://github.com/DigiBP/Team-Avocados/assets/51289552/c5ff7204-96ee-45e5-963d-10d9fbf1e499)
+![grafik](https://github.com/DigiBP/Team-Avocados/assets/51289552/b0e1088f-238a-4cb1-a743-b37bfb669896)
 
-![MicrosoftTeams-image (3)](https://github.com/DigiBP/Team-Avocados/assets/51289552/1d28f8ae-b9e1-4459-972a-8288ade54efa)
-
-### Make Scenario 3: Copy vacancy text from corporate site to LinkedIn
-![grafik](https://github.com/DigiBP/Team-Avocados/assets/51289552/33b43764-4b96-4f70-badb-97f2d726c548)
+An email notification will be sent to the HR manager, informing them about the new request. The HR manager will then proceed to open the Google Sheet and employ the "CHAT GPT for docs" add-on within the sheet to compose the job text. Once the HR manager has written and edited the job description, they will copy the job line to a second sheet within the document. The HTTP requests (43), (44), (46) and (47) are starting and finishing service tasks 'notifyHR' and 'HRApproval'.
 
 ![MicrosoftTeams-image (4)](https://github.com/DigiBP/Team-Avocados/assets/51289552/5e9e1452-a44c-4085-b2a0-a11d0cad6814)
 
-Subsequently, this action will trigger a script implemented in make.com, resulting in the creation of the "Vacancy form Approval and notify Hiring manager" process. This process will update a Google Form, which you can access through the following link: [https://docs.google.com/forms/d/18h6fdFhm93o8I8gcDr6QmqePoSiiGHFbiZgV7zKqq6M/edit](https://docs.google.com/forms/d/18h6fdFhm93o8I8gcDr6QmqePoSiiGHFbiZgV7zKqq6M/edit). By accessing this form, the Hiring Manager will have the opportunity to review, modify, and finally submit the Vacancy text.
+### Make Scenario 2: When vacancy text is approved make a draft for the corporate site
+![grafik](https://github.com/DigiBP/Team-Avocados/assets/51289552/c5ff7204-96ee-45e5-963d-10d9fbf1e499)
+Subsequently, this action will trigger a function implemented in make.com, resulting in the creation of the "Vacancy form Approval and notify Hiring manager" process. This process will update a Google Form, which you can access through the following link: [https://docs.google.com/forms/d/18h6fdFhm93o8I8gcDr6QmqePoSiiGHFbiZgV7zKqq6M/edit](https://docs.google.com/forms/d/18h6fdFhm93o8I8gcDr6QmqePoSiiGHFbiZgV7zKqq6M/edit). By accessing this form, the Hiring Manager will have the opportunity to review, modify, and finally submit the Vacancy text.
 
 Once the Hiring Manager has completed the form submission, they will receive an email notification confirming that the Vacancy text is ready. Simultaneously, a new row will be added to the Google Sheet located at [https://docs.google.com/spreadsheets/d/17i9H-005-jFDv5h35n2n8ZX8DWUVjX7WxcDoGL89XOQ/edit#gid=1903239970](https://docs.google.com/spreadsheets/d/17i9H-005-jFDv5h35n2n8ZX8DWUVjX7WxcDoGL89XOQ/edit#gid=1903239970).
 
-To further proceed, the HR manager will manually create or modify the script for the Telegram bot. In addition, an additional row in the Google Sheet resulting from the previous step will trigger the publication of the draft for the vacancy text on the corporate site. You can access the corporate site at the following link: [https://avocadoteamolten.blogspot.com/](https://avocadoteamolten.blogspot.com/).
+In addition, a row in the Google Sheet resulting from the previous step will trigger the publication of the draft for the vacancy text on the corporate site. You can access the corporate site at the following link: [https://avocadoteamolten.blogspot.com/](https://avocadoteamolten.blogspot.com/).
 
-Finally, the HR manager will publish the draft, leading to an automatic post on their LinkedIn profile. This post will contain a link to the chat-bot, facilitating further engagement and communication.
+In this scenario, a draft of the job offer is created and a confirmation email is sent to the HR manager. The two HTTP requests (7) and (8) start and complete the service task 'createDraft' respectively.
+![MicrosoftTeams-image (3)](https://github.com/DigiBP/Team-Avocados/assets/51289552/1d28f8ae-b9e1-4459-972a-8288ade54efa)
+
+### Make Scenario 3: Copy vacancy text from the corporate site to LinkedIn
+![grafik](https://github.com/DigiBP/Team-Avocados/assets/51289552/33b43764-4b96-4f70-badb-97f2d726c548)
+
+Finally, the HR manager will publish the draft, leading to an automatic post on their LinkedIn profile. This post will contain a link to the chatbot, facilitating further engagement and communication. The HTTP requests (5) and (6) start and complete the service task 'publishToLinkedIn'.
+
 
 ## First stage of Hiring Process
 
@@ -67,45 +68,61 @@ Finally, the HR manager will publish the draft, leading to an automatic post on 
 
 ![grafik](https://github.com/DigiBP/Team-Avocados/assets/51289552/01a46405-f2a3-4d69-aaa0-2a6f48fa3aca)
 
+The scenario is triggered by the completion of the first chatbot interaction by the candidate via webhook. The HTTP request (56) sends a message to Camunda to start the process and (57) starts the service task 'chatStore' whereas (58) finishes it which stores the data in a Google sheet seen below.
+
 ![MicrosoftTeams-image (6)](https://github.com/DigiBP/Team-Avocados/assets/51289552/10767ebc-61c5-4659-a4c7-9d4a7f05fcea)
 
+
 ![grafik](https://github.com/DigiBP/Team-Avocados/assets/51289552/8d89adb9-0129-400e-96b7-c6e4f6d9f35f)
+
+The second part of the scenario is a routing depending on the answers the candidate gave during his interaction with the bot. Either it goes to start the rejection scenario which is also calling in Camunda the BPMN process 'HR_Process_rejection' or...
 
 ### Make Scenario 5: Makes a google sheet with candidates and completed tasks
 ![grafik](https://github.com/DigiBP/Team-Avocados/assets/51289552/ca436b53-fc60-4088-9ad4-95d36aa9e86c)
 
-### Make Scenario 6: Rejection scenario
-![grafik](https://github.com/DigiBP/Team-Avocados/assets/51289552/bf32c2b9-c85d-41e6-8194-140672a1f42c)
-
-![grafik](https://github.com/DigiBP/Team-Avocados/assets/51289552/223f74cb-e885-43de-95cb-8eb0d1e56c0d)
-
-![grafik](https://github.com/DigiBP/Team-Avocados/assets/51289552/93b6de18-b5cf-4f2a-9dc6-6844336d9eb2)
-
-![grafik](https://github.com/DigiBP/Team-Avocados/assets/51289552/e5fd9696-bd91-44cb-a6b6-0fb00e97ef95)
-
+...it finds the candidate suitable based on the predefined criteria and triggers a scenario where the data is saved to another Google sheet for suitable criteria and sends the information to the HR.
 The applicant starts the Telegram bot, triggering the make.com scenario "From first contact with applicant to ask to complete a task." Inside this scenario, all applicant data is collected in our database at https://docs.google.com/spreadsheets/d/1ISpSu1nxhqAUCZm6f1OLuMFPmz-Kyb_rC2A1GSb4mEs/edit#gid=0.
 
-If the applicant within this scenario does not formally meet the requirements of the job, it triggers a "Rejection scenario" in make.com. They are asked if they want to leave their data in our database. If they choose to do so, their data remains, and they are sent a "We keep your data" message. If they do not want to leave their data, it is deleted, and they are sent a "We have deleted you data" message.
+If the applicant within this scenario does not formally meet the requirements of the job, it triggers a "Rejection scenario" in make.com. They are asked if they want to leave their data in our database. If they choose to do so, their data remains, and they are sent a "We keep your data" message. If they do not want to leave their data, it is deleted, and they are sent a "We have deleted your data" message.
 
 If the applicant qualifies, the bot asks them to perform a creative task.
 
 When the applicant performs the task, their data goes to the Google Sheet "Applicants with tasks" at https://docs.google.com/spreadsheets/d/17mvXzZ4ED96ni4ETstLweqnlSgD2uyOPsPqVD0brCKw/edit#gid=0 as part of the make.com scenario "Makes a Google Sheet with candidates and completed tasks."
-
 A new row in the previous Google Sheet notifies the HR manager about new applications.
-
 After the deadline, the HR manager sends a link to the "Applicants with tasks" database to the Hiring manager.
+
+### Make Scenario 6: Rejection scenario
+![grafik](https://github.com/DigiBP/Team-Avocados/assets/51289552/bf32c2b9-c85d-41e6-8194-140672a1f42c)
+The rejection scenario starts as soon, as the candidate writes 'next' to the chatbot to see his results. Then the HTTP request (22) fetches the data of 'checkDeletion' and depending on the candidate's answer if the data should be deleted or not, it is routed.
+
+![grafik](https://github.com/DigiBP/Team-Avocados/assets/51289552/223f74cb-e885-43de-95cb-8eb0d1e56c0d)
+Case: The candidate wants us to keep the data
+The HTTP request completes ' check deletion' and sends the value 'false' to Camunda, so the BPMN also knows which way to go at the XOR gateway. Then the chatbot informs the candidate and the service task 'keepData' is completed.
+
+![grafik](https://github.com/DigiBP/Team-Avocados/assets/51289552/93b6de18-b5cf-4f2a-9dc6-6844336d9eb2)
+Case: The candidate wants us to delete the data
+The HTTP request completes ' check deletion' and sends the value 'true' to Camunda. Then there is a lookup for the candidate's data and afterwards it is being deleted with the service task 'deleteData' being completed. 
+
+![grafik](https://github.com/DigiBP/Team-Avocados/assets/51289552/e5fd9696-bd91-44cb-a6b6-0fb00e97ef95)
+HTTP requests (26) and (27) complete 'sendConfirmation', where the confirmation is sent via chatbot.
+
 
 ## Second stage interview
 
 ### Make Scenario 7: Start Second Interview: 
 ![grafik](https://github.com/DigiBP/Team-Avocados/assets/51289552/f2ae08d7-b270-410f-9957-8c3a2259e227)
+As soon as the HR Manager confirmed a candidate as 'chosen' the scenario is triggered and the chatbot sends a message to the candidate to start the second stage of the interview.
 
 ### Make Scenario 8: Integration Webhooks, Google Calendar
 ![grafik](https://github.com/DigiBP/Team-Avocados/assets/51289552/e0b361e5-801d-46e1-a87e-3bae75a6529e)
+When the candidate starts the second stage the webhook starts the scenario. A message is sent via HTTP request (37) to Camunda to start the process there as well. HTTP request (38) starts 'checkTimeslots'. The Modules 'Google Calendar' - 'Get a Calendar' fetches all the information of the HR recruitment calendar whereas the 'Get Free/Busy Information' fetches the occupied slots in the calendar. Afterwards the 'Tools' modules do formatting functionalities as well as setting the variable of the input from the candidate where he suggested a date and wrote his mail address.
 
 ![grafik](https://github.com/DigiBP/Team-Avocados/assets/51289552/cb2d2425-1e94-43a6-a0da-91b68a067771)
+Then it is iterated on the array coming back from the the 'Get Free/Busy Information' function. There it is checked whether the date is suggested by the candidate is available or not in the calendar.
+
 
 ![grafik](https://github.com/DigiBP/Team-Avocados/assets/51289552/d87abfe0-2a1b-417f-8fb4-3927d46a251a)
+Depending on the outcome of the check it sends either a message to start the process again if the date was not available or it sends an invitation to the meeting to the candidate and confirms it via chatbot. This concludes the second stage of the interview.
 
 ## To-Be-Process
 
@@ -124,22 +141,6 @@ If the candidate is not rejected, the process advances to the user task "add can
 
 On the other hand, if the evaluation results are negative, the candidate is rejected. The following service task "Rejection Process" is executed which leads to the end event "Candidate rejected".
 
-### Evaluate candidate
-![grafik](https://github.com/DigiBP/Team-Avocados/assets/51289552/fa784ba2-a4a4-4070-92db-cd98da88b49a)
-
-The "Evaluate candidate" process commences with the messaging start event triggered by the receipt of the candidate evaluation. It initiates the evaluation phase, enabling the HR team to assess the candidate's suitability for the open position.
-
-At a critical juncture in the process, an Exclusive Gateway is encountered. This gateway, named "Evaluation Outcome," determines the course of action based on the outcome of the evaluation. It determines whether the candidate is accepted or rejected for further consideration.
-
-In the event that the candidate meets the necessary criteria, the process proceeds along the "Accepted" path. The system then engages in a service task known as "Check Available Time Slots" to ascertain suitable interview or discussion times.
-
-Following this, the next service task named "Send Calendar Invites" is executed, wherein the system dispatches calendar invites to the accepted candidate for the scheduled interview or discussion slots.
-
-Finally, the process culminates with an end event denoted as "Invitation Sent," signifying the successful transmission of calendar invites. This conclusion signifies the completion of the process for this candidate.
-
-In cases where the candidate does not meet the required standards during the "Evaluation Outcome" gateway, the process follows the "Rejected" path. Consequently, the process reaches its conclusion with an end event, indicating the rejection of the candidate's application. 
-
-This comprehensive process facilitates a streamlined evaluation and scheduling mechanism for the HR department, ensuring efficient handling of applications and effective arrangement of interviews or discussions with accepted candidates.
 
 ### Rejection process
 ![grafik](https://github.com/DigiBP/Team-Avocados/assets/51289552/cb27cd90-a23c-45e3-b784-31da5decf320)
@@ -158,6 +159,23 @@ After the successful deletion, the process continues with the service task "Send
 
 Finally, the process concludes with an end event.
 
+### Evaluate candidate
+![grafik](https://github.com/DigiBP/Team-Avocados/assets/51289552/fa784ba2-a4a4-4070-92db-cd98da88b49a)
+
+The "Evaluate candidate" process commences with the messaging start event triggered by the receipt of the candidate evaluation. It initiates the evaluation phase, enabling the HR team to assess the candidate's suitability for the open position.
+
+At a critical juncture in the process, an Exclusive Gateway is encountered. This gateway, named "Evaluation Outcome," determines the course of action based on the outcome of the evaluation. It determines whether the candidate is accepted or rejected for further consideration.
+
+In the event that the candidate meets the necessary criteria, the process proceeds along the "Accepted" path. The system then engages in a service task known as "Check Available Time Slots" to ascertain suitable interview or discussion times.
+
+Following this, the next service task named "Send Calendar Invites" is executed, wherein the system dispatches calendar invites to the accepted candidate for the scheduled interview or discussion slots.
+
+Finally, the process culminates with an end event denoted as "Invitation Sent," signifying the successful transmission of calendar invites. This conclusion signifies the completion of the process for this candidate.
+
+In cases where the candidate does not meet the required standards during the "Evaluation Outcome" gateway, the process follows the "Rejected" path. Consequently, the process reaches its conclusion with an end event, indicating the rejection of the candidate's application. 
+
+This comprehensive process facilitates a streamlined evaluation and scheduling mechanism for the HR department, ensuring efficient handling of applications and effective arrangement of interviews or discussions with accepted candidates.
+
 ### Vacancy posting
 ![grafik](https://github.com/DigiBP/Team-Avocados/assets/51289552/924e8961-aacc-455b-ab40-489d03111f30)
 
@@ -174,7 +192,14 @@ Finally, the job description is published to LinkedIn through the service task "
 The process concludes with the end event, signifying the successful completion of the process. This section of the HR process highlights the efficient handling of vacancy submissions, ensuring accurate data entry, alignment of job descriptions, and effective publication of job openings on LinkedIn.
 
 ## Integration
-3 different HTTP request
+The fundamentals of the integration of the automation into Camunda were HTTP POST request sent with a JSON body.
+Three different types of requests were used:
+-/fetchandlock
+To get the information of the service task
+-/complete
+To complete a service task
+-/message
+To trigger a flow starting with a 'Message Catch'
 
 ## Conclusion
 
@@ -184,9 +209,9 @@ These digitalization steps aimed to streamline and automate the HR recruitment p
 
 ## Limitations
 
-Because of the schedule meeting process, all operations in Make.com were depleated quickly, making it necessary to buy the option to add operations.
-To limit the scope and increase simplicity we focused on the essentiel process flow, without extensive error handling and alternative paths.
-Also, with the free version of make.com, you can only schedule a maximum of two scenarios.
+Because of the development of the schedule meeting process, all operations in Make.com were depleated quickly, making it necessary to buy the option to add operations.
+To limit the scope and increase simplicity we focused on the essential process flow, without extensive error handling and alternative paths.
+Also, with the free version of make.com, you can only schedule a maximum of two scenarios as well as not use any custom functions.
 
 ## Instructions
 
